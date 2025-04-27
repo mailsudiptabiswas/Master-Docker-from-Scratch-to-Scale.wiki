@@ -1,9 +1,11 @@
 # Scaling the Lab
 
-- Deploy Fluent Bit DaemonSets for Kubernetes
-- Centralize Prometheus scraping for multiple servers
-- Setup remote Loki clusters for multi-cloud logs
-- Use Alertmanager federation to route alerts globally
-- Horizontal Pod Autoscaling based on metrics
+- Use Docker Swarm or Kubernetes
+- Install Node Exporter on additional hosts
+- Use External Alertmanager for multiple clusters
+- Push Loki Logs to a central Loki cluster
 
-Future expansions are very easy after mastering this base lab!
+## Multi-Host Monitoring (future steps)
+- Add remote node exporters
+- Scrape multiple nodes with Prometheus
+- Centralize Fluent Bit log collection
