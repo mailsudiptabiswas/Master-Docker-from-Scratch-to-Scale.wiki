@@ -11,3 +11,9 @@
 sudo apt update
 curl -fsSL https://get.docker.com | sudo bash
 sudo apt install docker-compose-plugin
+```
+```bash
+git clone https://github.com/mailsudiptabiswas/Master-Docker-from-Scratch-to-Scale.git
+cd docker-monitoring-logging-lab
+docker compose up -d --build
+````
