@@ -3,3 +3,7 @@
 ## Query all logs
 ```log
 {job="fluent-bit"}
+```
+```log
+{severity="detected"}
+```
